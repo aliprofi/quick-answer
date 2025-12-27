@@ -27,3 +27,5 @@
 ## 👤 Автор
 
 **Али Профи** Сайт: [https://aliprofi.ru](https://aliprofi.ru)
+
+![Preview](screenshot.png)![Как найти магазин продавца на Алиэкспресс по названию 🔍 2025 — Яндекс Браузер ](https://github.com/user-attachments/assets/6f6476fa-71ec-47df-ac9f-cc9b9a81a18d)
